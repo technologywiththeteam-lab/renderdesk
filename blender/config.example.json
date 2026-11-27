@@ -1,0 +1,9 @@
+{
+  "drive_root": "G:\\My Drive\\RenderQueue",
+  "local_workspace": "C:\\Users\\YOU\\AppData\\Local\\RenderDeskBlender\\state",
+  "blender_executable": "C:\\Program Files\\Blender Foundation\\Blender 4.2\\blender.exe",
+  "ffmpeg_executable": "C:\\ffmpeg\\bin\\ffmpeg.exe",
+  "ffprobe_executable": "C:\\ffmpeg\\bin\\ffprobe.exe",
+  "prefer_gpu": true,
+  "heartbeat_interval_seconds": 15
+}

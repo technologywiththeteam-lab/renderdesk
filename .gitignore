@@ -1,0 +1,45 @@
+# secrets and local config
+.env
+*.env
+config.local.*
+secrets/
+*.pem
+*.key
+client_secret*.json
+credentials*.json
+token*.json
+*.token
+# browser/session data
+Chrome*/
+User Data/
+Profile*/
+Cookies
+*.sqlite
+cookies*.txt
+# outputs and media
+output/
+outputs/
+renders/
+frames/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.blend1
+*.png
+!docs/*.png
+# runtime
+logs/
+*.log
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+state/
+*.lock
+.DS_Store
+Thumbs.db
+
+config.json
+!*.example.json

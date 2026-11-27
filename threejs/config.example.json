@@ -1,0 +1,11 @@
+{
+  "drive_root": "G:\\My Drive\\RenderQueue",
+  "local_workspace": "C:\\Users\\YOU\\AppData\\Local\\RenderDeskThreeJS\\state",
+  "runtime_dir": "C:\\Users\\YOU\\AppData\\Local\\RenderDeskThreeJS\\runtime",
+  "chrome_executable": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "ffmpeg_executable": "C:\\ffmpeg\\bin\\ffmpeg.exe",
+  "inbox_name": "jobs_threejs",
+  "poll_seconds": 20,
+  "heartbeat_interval_seconds": 15,
+  "checkpoint_every_frames": 50
+}
